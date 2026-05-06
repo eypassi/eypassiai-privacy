@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung – eypassiai</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 24px; color: #1a1a1a; line-height: 1.7; }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin-top: 36px; color: #0a7aff; }
+    p, li { font-size: 15px; color: #333; }
+    ul { padding-left: 20px; }
+    .meta { color: #888; font-size: 13px; margin-bottom: 40px; }
+    a { color: #0a7aff; }
+    hr { border: none; border-top: 1px solid #eee; margin: 40px 0; }
+  </style>
+</head>
+<body>
+
+<h1>Datenschutzerklärung</h1>
+<p class="meta">Zuletzt aktualisiert: Mai 2026 · App: eypassiai</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>
+  Pascal Weber<br>
+  E-Mail: <a href="mailto:passiweber@icloud.com">passiweber@icloud.com</a>
+</p>
+
+<h2>2. Welche Daten werden erfasst?</h2>
+<p>eypassiai erfasst ausschließlich Daten, die du aktiv eingibst:</p>
+<ul>
+  <li><strong>Kontodaten:</strong> E-Mail-Adresse (für Login via Supabase Auth)</li>
+  <li><strong>Immobiliendaten:</strong> Adressen, Kaufpreise, Mieteinnahmen, Kosten</li>
+  <li><strong>Mieterdaten:</strong> Namen, Vertragskonditionen, Zahlungshistorie</li>
+  <li><strong>Buchungen:</strong> Beträge, Kategorien, Datum, Notizen</li>
+  <li><strong>Belege:</strong> Fotos von Kassenbons und Rechnungen (optional)</li>
+  <li><strong>Fahrtkosten:</strong> Kilometerangaben und Zweck</li>
+</ul>
+<p>Es werden <strong>keine</strong> Tracking-Daten, Analysedaten oder Gerätekennungen erfasst.</p>
+
+<h2>3. Wo werden die Daten gespeichert?</h2>
+<p>
+  Alle Daten werden in einer <strong>Supabase-Datenbank in der EU (Frankfurt, AWS eu-central-1)</strong> gespeichert.
+  Deine Daten sind durch Row Level Security geschützt – kein anderer Nutzer kann deine Daten einsehen.
+</p>
+
+<h2>4. Beleg-Scan (KI-Analyse)</h2>
+<p>
+  Wenn du die Scan-Funktion nutzt, wird das Foto deines Belegs zur Analyse an die
+  <strong>Claude API von Anthropic</strong> (USA) übermittelt. Das Bild wird nur zur Extraktion
+  von Betragsangaben, Datum und IBAN verwendet und nicht dauerhaft von Anthropic gespeichert.
+  Details: <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>
+</p>
+
+<h2>5. Rechtsgrundlage</h2>
+<p>
+  Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO
+  (Vertragserfüllung) und Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse
+  an der Bereitstellung der App-Funktionalität).
+</p>
+
+<h2>6. Deine Rechte</h2>
+<ul>
+  <li><strong>Auskunft:</strong> Du kannst jederzeit Auskunft über deine gespeicherten Daten anfordern.</li>
+  <li><strong>Löschung:</strong> Du kannst dein Konto und alle Daten direkt in der App löschen (Mehr → Konto löschen).</li>
+  <li><strong>Export:</strong> Buchungen können als CSV exportiert werden.</li>
+  <li><strong>Beschwerde:</strong> Du hast das Recht, dich bei einer Datenschutzbehörde zu beschweren.</li>
+</ul>
+
+<h2>7. Datenweitergabe</h2>
+<p>
+  Deine Daten werden <strong>nicht an Dritte verkauft oder weitergegeben</strong>.
+  Technische Dienstleister (Supabase, Anthropic) erhalten nur die für den Betrieb
+  notwendigen Daten und sind vertraglich zur Vertraulichkeit verpflichtet.
+</p>
+
+<h2>8. Datensicherheit</h2>
+<p>
+  Alle Datenübertragungen erfolgen verschlüsselt (HTTPS/TLS).
+  Passwörter werden nicht gespeichert – die Authentifizierung erfolgt über
+  Supabase Auth (bcrypt-gehashte Tokens).
+</p>
+
+<h2>9. Kontakt</h2>
+<p>
+  Bei Fragen zum Datenschutz wende dich an:
+  <a href="mailto:passiweber@icloud.com">passiweber@icloud.com</a>
+</p>
+
+<hr>
+<p style="color:#aaa;font-size:13px;">eypassiai · Immobilien-Steuerverwaltung · © 2026 Pascal Weber</p>
+
+</body>
+</html>
